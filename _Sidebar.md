@@ -1,2 +1,2 @@
 - [Home](./Home)
-- [Mac](./Mac)
+- [Mac-Sync](./Mac-Sync)

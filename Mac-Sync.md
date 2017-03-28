@@ -7,20 +7,20 @@ mac から mac へお引っ越し
 
 ## Software
 
-- Box
+- Box (Appはインストールせず Web Page から使用する)
 - Google Chrome Stable + Canary
 - Google IME
   - 辞書: box/pc-sync/Google.IME.dict.txt
 - Xcode
-- MacVIM
+- MacVim
   - https://github.com/splhack/macvim-kaoriya/releases/tag/20170322
 - iTerm
 - 夜フクロウ or Twitter (App Store)
-- Line
+- Line (App Store)
 - OBS
 - LadioCast
 - VLC
-- The Unarchiver
+- The Unarchiver (App Store)(4GB を超えるファイルの解凍に必要)
 - AppCleaner
 - Android File Transfer
 - Audacity

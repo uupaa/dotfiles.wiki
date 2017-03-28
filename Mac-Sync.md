@@ -32,7 +32,7 @@ Mac El Capitan から Mac Sierra へお引っ越し
     - Extensions: Beautify, ESLint, npm (npm support for VS Code), Vim, TSLint, C/C++, C++ Intellisense
 - VirtualBox - https://www.virtualbox.org/
     - MSEdge - Win10_preview - https://developer.microsoft.com/en-us/microsoft-edge/tools/vms/
-    - 共有フォルダ `mkdir ~/Downloads/VM-SHARE`
+    - 共有フォルダ `mkdir ~/Downloads/VM-SHARE` 自動マウント
 - The Unarchiver (App Store)(4GB を超えるファイルの解凍に必要)(Sierra ではOS標準で解答できるため不要っぽい)
 - Slack (App Store)
 - Charles - https://www.charlesproxy.com/

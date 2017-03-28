@@ -1,4 +1,4 @@
-mac から mac へお引っ越し
+Mac El Capitan から Mac Sierra へお引っ越し
 
 ## OS Settings
 

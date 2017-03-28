@@ -12,22 +12,23 @@ mac から mac へお引っ越し
 - Google IME
   - 辞書: box/pc-sync/Google.IME.dict.txt
 - Xcode
-- MacVim
-  - https://github.com/splhack/macvim-kaoriya/releases/tag/20170322
-- iTerm
-- 夜フクロウ or Twitter (App Store)
+- Xcode command line tools
+    - menu -> Xcode -> Open Developer Tools -> More Developer Tools -> (open WebPage, Login Apple Dev ID) -> Download DeveloperTools
+- MacVim - https://github.com/splhack/macvim-kaoriya/releases/tag/20170322
+- iTerm - https://www.iterm2.com/
+- 夜フクロウ (App Store)
 - Line (App Store)
-- OBS
-- LadioCast
-- VLC
+- OBS - https://obsproject.com/
+- LadioCast (App Store)
+- VLC - http://www.videolan.org/
 - The Unarchiver (App Store)(4GB を超えるファイルの解凍に必要)
-- AppCleaner
-- Android File Transfer
-- Audacity
+- AppCleaner - http://freemacsoft.net/appcleaner/
+- Android File Transfer - https://www.android.com/filetransfer/
+- Audacity - http://www.audacityteam.org/
 - 0xED (不要かも)
-- Docker
-- SWFInvestigator
-- Android Studio
+- Docker - https://store.docker.com/
+- SWFInvestigator - http://labs.adobe.com/technologies/swfinvestigator/
+- Android Studio - https://developer.android.com/studio/
 - VS Code
     - Extensions: Beautify, ESLint, npm, Vim, TSLint, C/C++, C++ Intellisense
 - VirtualBox

@@ -2,6 +2,11 @@
 
 mac から mac へのお引っ越し手順
 
+## OS Settings
+
+- Window を3本指でドラッグ可能にする
+  - https://support.apple.com/ja-jp/HT204609
+
 ## Software
 
 - Box

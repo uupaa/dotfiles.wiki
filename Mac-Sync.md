@@ -1,12 +1,15 @@
-# Mac-SYNC
+# Mac-Sync
 
 mac から mac へのお引っ越し手順
 
-# Install Google IME
+## 必要なソフトウェア
 
-ググってダウンロード, 辞書は、box の pc-sync からダウンロードし設定
+- Install Google IME and 辞書
+  - ググってダウンロード, 辞書は、box の pc-sync フォルダからダウンロードし辞書ツールで import
 
-# Home の設定
+## 開発環境の設定
+
+### Home
 
 ```bash
 cd ~
@@ -17,6 +20,3 @@ ln -s ~/dotfiles/.vimtemplate .vimtemplate
 ln -s ~/dotfiles/.gvimrc .gvimrc
 ln -s ~/dotfiles/.gitconfig .gitconfig
 ```
-
-
-

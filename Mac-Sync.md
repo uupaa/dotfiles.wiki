@@ -1,6 +1,4 @@
-# Mac-Sync
-
-mac から mac へのお引っ越し手順
+mac から mac へお引っ越し
 
 ## OS Settings
 

@@ -8,16 +8,31 @@ mac から mac へのお引っ越し手順
 - Google Chrome Stable + Canary
 - Google IME
   - 辞書: box/pc-sync/Google.IME.dict.txt
+- Xcode
 - MacVIM
   - https://github.com/splhack/macvim-kaoriya/releases/tag/20170322
 - iTerm
-- Twitter
+- 夜フクロウ or Twitter (App Store)
 - Line
 - OBS
+- LadioCast
+- VLC
+- The Unarchiver
+- AppCleaner
+- Android File Transfer
+- Audacity
+- 0xED (不要かも)
+- Docker
+- SWFInvestigator
+- Android Studio
 - VS Code
     - Extensions: Beautify, ESLint, npm, Vim, TSLint, C/C++, C++ Intellisense
 - VirtualBox
     - MSEdge - Win10_preview
+- Slack
+- Charles
+- Gyazo (App Store)
+- Skitch (App Store)
 
 ## DevEnv
 

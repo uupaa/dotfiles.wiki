@@ -2,14 +2,23 @@
 
 mac から mac へのお引っ越し手順
 
-## 必要なソフトウェア
+## Software
 
-- Install Google IME and 辞書
-  - ググってダウンロード, 辞書は、box の pc-sync フォルダからダウンロードし辞書ツールで import
+- Box
+- Google Chrome Stable + Canary
+- Google IME
+  - 辞書: box/pc-sync/Google.IME.dict.txt
+- MacVIM
+  - https://github.com/splhack/macvim-kaoriya/releases/tag/20170322
+- iTerm
+- Twitter
+- Line
+- OBS
+- VS Code
+- VirtualBox
+    - MSEdge - Win10_preview
 
-## 開発環境の設定
-
-### Home
+## DevEnv
 
 ```bash
 cd ~
@@ -19,4 +28,10 @@ ln -s ~/dotfiles/.vimrc .vimrc
 ln -s ~/dotfiles/.vimtemplate .vimtemplate
 ln -s ~/dotfiles/.gvimrc .gvimrc
 ln -s ~/dotfiles/.gitconfig .gitconfig
+```
+
+```bash
+cd ~
+mkdir ./.ssh
+秘密鍵を box/ssh からコピー
 ```

@@ -21,7 +21,6 @@ mac から mac へお引っ越し
 - OBS - https://obsproject.com/
 - LadioCast (App Store)
 - VLC - http://www.videolan.org/
-- The Unarchiver (App Store)(4GB を超えるファイルの解凍に必要)
 - AppCleaner - http://freemacsoft.net/appcleaner/
 - Android File Transfer - https://www.android.com/filetransfer/
 - Audacity - http://www.audacityteam.org/
@@ -29,13 +28,14 @@ mac から mac へお引っ越し
 - Docker - https://store.docker.com/
 - SWFInvestigator - http://labs.adobe.com/technologies/swfinvestigator/
 - Android Studio - https://developer.android.com/studio/
-- VS Code
-    - Extensions: Beautify, ESLint, npm, Vim, TSLint, C/C++, C++ Intellisense
-- VirtualBox
-    - MSEdge - Win10_preview
-- Slack
-- Charles
-- Gyazo (App Store)
+- VS Code - https://code.visualstudio.com/
+    - Extensions: Beautify, ESLint, npm (npm support for VS Code), Vim, TSLint, C/C++, C++ Intellisense
+- VirtualBox - https://www.virtualbox.org/
+    - MSEdge - Win10_preview - https://developer.microsoft.com/en-us/microsoft-edge/tools/vms/
+- The Unarchiver (App Store)(4GB を超えるファイルの解凍に必要)(Sierra ではOS標準で解答できるため不要っぽい)
+- Slack (App Store)
+- Charles - https://www.charlesproxy.com/
+- Gyazo - https://gyazo.com/download/
 - Skitch (App Store)
 
 ## DevEnv

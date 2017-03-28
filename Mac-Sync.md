@@ -15,6 +15,7 @@ mac から mac へのお引っ越し手順
 - Line
 - OBS
 - VS Code
+    - Extensions: Beautify, ESLint, npm, Vim, TSLint, C/C++, C++ Intellisense
 - VirtualBox
     - MSEdge - Win10_preview
 

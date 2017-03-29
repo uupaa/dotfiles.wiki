@@ -5,8 +5,8 @@ Mac El Capitan から Mac Sierra へお引っ越し
 作業ディレクトリとバックアップディレクトリを作成する。
 
 ```bash
-mkdir ~/wip
-mkdir ~/backup
+mkdir ~/wip    # 作業全般をここで行う
+mkdir ~/backup # 汎用バックアップ用
 ```
 
 ## OS Settings

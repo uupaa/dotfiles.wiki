@@ -38,6 +38,14 @@ Mac El Capitan から Mac Sierra へお引っ越し
 - Charles - https://www.charlesproxy.com/
 - Gyazo - https://gyazo.com/download/
 - Skitch (App Store)
+- Karabiner - https://pqrs.org/osx/karabiner/index.html.ja
+   - Karabiner が利用できない場合は Karabiner-Elements を利用する
+   - KeyRepeat を設定できない版の場合は、http://vimtaku.github.io/blog/2017/01/29/keyrepeat/ を参考に以下を設定する
+
+    ```bash
+    defaults write -g InitialKeyRepeat -int 9
+    defaults write -g KeyRepeat -int 2
+    ```
 
 # Change Shell
 
@@ -114,7 +122,7 @@ git clone http://github.com/gmarik/vundle.git ~/.vim/vundle/vundle.git
 
 MacVim を再起動し MacVim 上で、 `:BundleInstall` を実行
 
-grep 機能を nerdtree に追加するには、http://yp.xenophy.com/?p=78 を参考に https://gist.githubusercontent.com/masaakif/414375/raw/71cf6a760578c2d484a835a6195facd7fb1368c6/grep_menuitem.vim を ~/.vim/bundle/nerdtree/nerdtree_plugin/grep_menuitem.vim にコピー
+grep 機能を nerdtree に追加するには、http://yp.xenophy.com/?p=78 を参考に https://gist.githubusercontent.com/masaakif/414375/raw/71cf6a760578c2d484a835a6195facd7fb1368c6/grep_menuitem.vim を ~/.vim/bundle/nerdtree/nerdtree_plugin/grep_menuitem.vim にコピーし、MacVim を再起動すると、grep が可能に
 
 ```
 """" grep_menuitem.vim

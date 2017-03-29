@@ -17,6 +17,17 @@ Mac El Capitan から Mac Sierra へお引っ越し
 - MacVim - https://github.com/splhack/macvim-kaoriya/releases/tag/20170322
 - iTerm - https://www.iterm2.com/
 - 夜フクロウ (App Store)
+    - 設定
+        - 表示
+            - [x] 片思いバッジを表示する
+        - テキスト入力
+            - 投稿に使用するキー Return ▶ Control + Return
+        - 通知
+            - [ ] 効果音を有効化する
+        - サービス
+            - イメージサービス
+                - http://gadget-shot.com/apps/mac-apps/22638
+- [Mac VIM](https://code.google.com/p/macvim-kaoriya/)
 - Line (App Store)
 - OBS - https://obsproject.com/
 - LadioCast (App Store)
@@ -40,7 +51,7 @@ Mac El Capitan から Mac Sierra へお引っ越し
 - Skitch (App Store)
 - Karabiner - https://pqrs.org/osx/karabiner/index.html.ja
    - Karabiner が利用できない場合は Karabiner-Elements を利用する
-   - KeyRepeat を設定できない版の場合は、http://vimtaku.github.io/blog/2017/01/29/keyrepeat/ を参考に以下を設定する
+   - KeyRepeat を設定できない版の場合は、http://vimtaku.github.io/blog/2017/01/29/keyrepeat/ を参考に以下を設定し適当なタイミングでOSを再起動する
 
     ```bash
     defaults write -g InitialKeyRepeat -int 9
@@ -77,6 +88,37 @@ cp id_rsa.pub ./.ssh
 chmod 0600 id_rsa
 chmod 0600 id_rsa.pub
 ```
+
+コピーしない場合は以下の手順で新規に作成し、GitHub 等に登録しておく
+
+参考: https://help.github.com/articles/generating-ssh-keys/
+
+```sh
+cd ~
+mkdir ./.ssh
+ls -al ~/.ssh
+ssh-keygen -t rsa -C "uupaa.js@gmail.com"
+
+> Generating public/private rsa key pair.
+> Enter file in which to save the key (~/.ssh/id_rsa):   [ENTER] をタイプ
+> Enter passphrase (empty for no passphrase):  パスフレーズを入力
+> Enter same passphrase again: パスフレーズを再入力
+> Your identification has been saved in ~/.ssh/id_rsa.
+> Your public key has been saved in ~/.ssh/id_rsa.pub.
+> The key fingerprint is:
+> 16:57:3f:66:....:fe:6c:eb uupaa.js@gmail.com
+
+eval "$(ssh-agent -s)"
+ssh-add ~/.ssh/id_rsa
+
+> Enter passphrase for ~/.ssh/id_rsa:  パスフレーズを入力
+> Identity added: ~/.ssh/id_rsa (~/.ssh/id_rsa)
+
+pbcopy < ~/.ssh/id_rsa.pub   クリップボードに公開鍵がコピーされる
+```
+
+この状態で GitHub にログインし、 https://github.com/settings/ssh で `[Add SSH Key]` をクリックし Title に適当な名前を設定し、
+Key に先ほどコピーした 公開鍵をペーストし `[Add Key]` をクリックして登録
 
 # dotfiles の適用
 
@@ -122,7 +164,7 @@ git clone http://github.com/gmarik/vundle.git ~/.vim/vundle/vundle.git
 
 MacVim を再起動し MacVim 上で、 `:BundleInstall` を実行
 
-grep 機能を nerdtree に追加するには、http://yp.xenophy.com/?p=78 を参考に https://gist.githubusercontent.com/masaakif/414375/raw/71cf6a760578c2d484a835a6195facd7fb1368c6/grep_menuitem.vim を ~/.vim/bundle/nerdtree/nerdtree_plugin/grep_menuitem.vim にコピーし、MacVim を再起動すると、grep が可能に
+grep 機能を nerdtree に追加するには、http://yp.xenophy.com/?p=78 を参考に https://gist.githubusercontent.com/masaakif/414375/raw/71cf6a760578c2d484a835a6195facd7fb1368c6/grep_menuitem.vim を ~/.vim/bundle/nerdtree/nerdtree_plugin/grep_menuitem.vim にコピーし、MacVim を再起動すると grep が可能に
 
 ```
 """" grep_menuitem.vim

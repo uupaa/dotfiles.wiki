@@ -24,7 +24,7 @@ Mac El Capitan から Mac Sierra へお引っ越し
 - AppCleaner - http://freemacsoft.net/appcleaner/
 - Android File Transfer - https://www.android.com/filetransfer/
 - Audacity - http://www.audacityteam.org/
-- 0xED (不要かも)
+- 0xED - http://www.suavetech.com/0xed/
 - Docker - https://store.docker.com/
 - SWFInvestigator - http://labs.adobe.com/technologies/swfinvestigator/
 - Android Studio - https://developer.android.com/studio/
@@ -39,7 +39,37 @@ Mac El Capitan から Mac Sierra へお引っ越し
 - Gyazo - https://gyazo.com/download/
 - Skitch (App Store)
 
-## DevEnv
+# Change Shell
+
+`cat /etc/shells` で利用可能なシェルとパスを確認し `chsh -s /bin/zsh` でシェルを変更。一度ログアウト
+
+```bash
+cat /etc/shells
+
+> /bin/bash
+> /bin/csh
+> /bin/ksh
+> /bin/sh
+> /bin/tcsh
+> /bin/zsh
+
+chsh -s /bin/zsh
+```
+
+# 秘密鍵/公開鍵
+
+秘密鍵を box/ssh などからコピーし、パーミッションを 0600 に変更
+
+```bash
+cd ~
+mkdir ./.ssh
+cp id_rsa ./.ssh
+cp id_rsa.pub ./.ssh
+chmod 0600 id_rsa
+chmod 0600 id_rsa.pub
+```
+
+# dotfiles の適用
 
 ```bash
 cd ~
@@ -49,10 +79,4 @@ ln -s ~/dotfiles/.vimrc .vimrc
 ln -s ~/dotfiles/.vimtemplate .vimtemplate
 ln -s ~/dotfiles/.gvimrc .gvimrc
 ln -s ~/dotfiles/.gitconfig .gitconfig
-```
-
-```bash
-cd ~
-mkdir ./.ssh
-秘密鍵を box/ssh からコピー
 ```

@@ -51,6 +51,8 @@ Mac El Capitan から Mac Sierra へお引っ越し
 - Skitch (App Store)
 - HomeBrew `ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 - ag `brew install ag`
+- node
+   - WebModule でビルドする場合は `brew install node@0.12`
 - Karabiner - https://pqrs.org/osx/karabiner/index.html.ja
    - Karabiner が利用できない場合は Karabiner-Elements を利用する
    - KeyRepeat を設定できない版の場合は、http://vimtaku.github.io/blog/2017/01/29/keyrepeat/ を参考に以下を設定し適当なタイミングでOSを再起動する

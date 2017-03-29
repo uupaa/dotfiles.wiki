@@ -102,7 +102,7 @@ Chrome に ログインしていると自動的にブックマークと拡張機
 
 # MacVIM
 
-バックアップディレクトリを作成し、 Vundle をインストールします。
+バックアップディレクトリを作成し、 Vundle をインストール
 
 ```bash
 cd ~
@@ -112,11 +112,9 @@ mkdir .vim
 git clone http://github.com/gmarik/vundle.git ~/.vim/vundle/vundle.git
 ```
 
-MacVim を再起動し、 MacVim 上で、 `:BundleInstall` を実行します。
+MacVim を再起動し MacVim 上で、 `:BundleInstall` を実行
 
-grep 機能を nerdtree に追加します。
-
-http://yp.xenophy.com/?p=78 を参考に https://gist.githubusercontent.com/masaakif/414375/raw/71cf6a760578c2d484a835a6195facd7fb1368c6/grep_menuitem.vim を ~/.vim/bundle/nerdtree/nerdtree_plugin/grep_menuitem.vim にコピーするします。
+grep 機能を nerdtree に追加するには、http://yp.xenophy.com/?p=78 を参考に https://gist.githubusercontent.com/masaakif/414375/raw/71cf6a760578c2d484a835a6195facd7fb1368c6/grep_menuitem.vim を ~/.vim/bundle/nerdtree/nerdtree_plugin/grep_menuitem.vim にコピー
 
 ```
 """" grep_menuitem.vim

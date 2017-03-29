@@ -41,7 +41,7 @@ Mac El Capitan から Mac Sierra へお引っ越し
 
 # Change Shell
 
-`cat /etc/shells` で利用可能なシェルとパスを確認し `chsh -s /bin/zsh` でシェルを変更。一度ログアウト
+`cat /etc/shells` で利用可能なシェルとパスを確認し `chsh -s /bin/zsh` でシェルを変更。ターミナルを再起動
 
 ```bash
 cat /etc/shells
@@ -58,7 +58,8 @@ chsh -s /bin/zsh
 
 # 秘密鍵/公開鍵
 
-秘密鍵を box/ssh などからコピーし、パーミッションを 0600 に変更
+秘密鍵を box/ssh などからコピーし、パーミッションを 0600 に変更。  
+これを忘れると `WARNING: UNPROTECTED PRIVATE KEY FILE` と怒られる。
 
 ```bash
 cd ~

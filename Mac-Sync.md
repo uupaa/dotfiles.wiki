@@ -81,3 +81,20 @@ ln -s ~/dotfiles/.vimtemplate .vimtemplate
 ln -s ~/dotfiles/.gvimrc .gvimrc
 ln -s ~/dotfiles/.gitconfig .gitconfig
 ```
+
+# Chrome Bookmark and Extensions
+
+Chrome に ログインしていると自動的にブックマークと拡張機能が引き継がれる。以下がヘビーユースしている拡張機能
+
+- [Allow-Control-Allow-Origin](https://chrome.google.com/webstore/detail/allow-control-allow-origi/nlfbmbojpeacfghkpbjhddihlkkiljbi)
+    - ブラウザのCORS制限を突破する拡張機能です。これがないとテストできずに困ったことになるので入れておく
+- [Chrome Apps & Extensions Developer Tools](https://chrome.google.com/webstore/detail/chrome-apps-extensions-de/ohmmkhmmmpcnpikjeljgnaoabkaalbgc) 
+    - グランブルーファンタジーなどのChrome Apps化されているゲームでDevToolsを開くための拡張機能です。これがないとChrome Appsベースのアプリをデバッグできないので入れておく
+- [Google 翻訳](https://chrome.google.com/webstore/detail/google-translate/aapbdbdomjkkjkaonfhkkikfgjllcleb)
+- [JSONView](https://chrome.google.com/webstore/detail/jsonview/chklaanhfefbnpoihckbnefhakgolnmc)
+    - 人間が読めない状態の JSON を pretty print してくれる拡張機能です。 JSON Parse Error が発生する場合は、エラーの場所を指摘してくれます
+- [RSS Feed Reader](https://chrome.google.com/webstore/detail/rss-feed-reader/pnjaodmkngahhkoihejjehlcdlnohgmp)
+- [The QR Code Extension](https://chrome.google.com/webstore/detail/the-qr-code-extension/oijdcdmnjjgnnhgljmhkjlablaejfeeb)
+    - Chrome で表示中のページを Mobile Safari や Chrome for Android で表示したい場合などに有用です。USBケーブルがない場合などにURLを手打ちせずに済みます
+- [Wiki Search for GitHub](https://chrome.google.com/webstore/detail/wiki-search-for-github/gdifdhnjmjaidbajhapmbcbnoocoeooc)
+    - GitHub の wiki ページに検索機能を付与する拡張機能です

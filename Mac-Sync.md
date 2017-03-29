@@ -53,6 +53,9 @@ Mac El Capitan から Mac Sierra へお引っ越し
 - ag `brew install ag`
 - node
    - WebModule でビルドする場合は `brew install node@0.12`
+- nginx `brew install nginx`
+   - /usr/local/etc/nginx/nginx.conf を自分用の設定に置き換える
+- ffmpeg `brew install ffmpeg`
 - Karabiner - https://pqrs.org/osx/karabiner/index.html.ja
    - Karabiner が利用できない場合は Karabiner-Elements を利用する
    - KeyRepeat を設定できない版の場合は、http://vimtaku.github.io/blog/2017/01/29/keyrepeat/ を参考に以下を設定し適当なタイミングでOSを再起動する

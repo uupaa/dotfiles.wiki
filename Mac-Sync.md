@@ -1,11 +1,20 @@
 Mac El Capitan から Mac Sierra へお引っ越し
 
+## Add Working Directory
+
+作業ディレクトリとバックアップディレクトリを作成する。
+
+```bash
+mkdir ~/wip
+mkdir ~/backup
+```
+
 ## OS Settings
 
 - Window を3本指でドラッグ可能にする
   - https://support.apple.com/ja-jp/HT204609
 
-## Software
+## Add Software
 
 - Box (Appはインストールせず Web Page から使用する)
 - Google Chrome Stable + Canary
@@ -82,9 +91,9 @@ cat /etc/shells
 chsh -s /bin/zsh
 ```
 
-# 秘密鍵/公開鍵
+# Add RSA Key pairs
 
-秘密鍵をコピーし、パーミッションを 0600 に変更。  
+手持ちの秘密鍵をコピーし、パーミッションを 0600 に変更。  
 これを忘れると `WARNING: UNPROTECTED PRIVATE KEY FILE` と怒られる。
 
 ```bash
@@ -96,7 +105,7 @@ chmod 0600 id_rsa
 chmod 0600 id_rsa.pub
 ```
 
-コピーしない場合は以下の手順で新規に作成し、GitHub 等に登録しておく
+新規に作成する場合は、以下の手順で作成後に GitHub 等に登録しておく
 
 参考: https://help.github.com/articles/generating-ssh-keys/
 
@@ -162,10 +171,8 @@ Chrome に ログインしていると自動的にブックマークと拡張機
 バックアップディレクトリを作成し、 Vundle をインストール
 
 ```bash
-cd ~
-mkdir ~/backup             # 汎用バックアップディレクトリを作成
 mkdir ~/backup/vim         # vim用バックアップディレクトリを作成
-mkdir .vim
+mkdir ~/.vim
 git clone http://github.com/gmarik/vundle.git ~/.vim/vundle/vundle.git
 ```
 

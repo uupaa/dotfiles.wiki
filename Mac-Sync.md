@@ -22,7 +22,7 @@ mkdir ~/backup # 汎用バックアップ用
   - 辞書: box/pc-sync/Google.IME.dict.txt
 - Xcode
 - Xcode command line tools
-    - menu -> Xcode -> Open Developer Tools -> More Developer Tools -> (open WebPage, Login Apple Dev ID) -> Download DeveloperTools
+    - Xcode を起動し menu の Xcode から Open Developer Tools -> More Developer Tools -> (open WebPage, Login Apple Dev ID) -> Download DeveloperTools
 - MacVim - https://github.com/splhack/macvim-kaoriya/releases/tag/20170322
 - iTerm - https://www.iterm2.com/
 - 夜フクロウ (App Store)

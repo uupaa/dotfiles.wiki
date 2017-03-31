@@ -20,6 +20,7 @@ mkdir ~/backup # 汎用バックアップ用
 - Google Chrome Stable + Canary
 - Google IME
   - 辞書: box/pc-sync/Google.IME.dict.txt
+- Safari Technology Preview - https://developer.apple.com/safari/download/
 - Xcode
 - Xcode command line tools
     - Xcode を起動し menu の Xcode から Open Developer Tools -> More Developer Tools -> (open WebPage, Login Apple Dev ID) -> Download DeveloperTools

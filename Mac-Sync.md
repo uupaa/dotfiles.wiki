@@ -72,7 +72,7 @@ mkdir ~/backup # 汎用バックアップ用
 
     ```bash
     defaults write -g InitialKeyRepeat -int 9
-    defaults write -g KeyRepeat -int 2
+    defaults write -g KeyRepeat -int 1
     ```
 
 # Change Shell

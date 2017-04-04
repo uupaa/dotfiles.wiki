@@ -71,9 +71,17 @@ mkdir ~/backup # 汎用バックアップ用
    - KeyRepeat を設定できない版の場合は、http://vimtaku.github.io/blog/2017/01/29/keyrepeat/ を参考に以下を設定し適当なタイミングでOSを再起動する
 
     ```bash
-    defaults write -g InitialKeyRepeat -int 9
-    defaults write -g KeyRepeat -int 2
+    defaults find KeyRepeat     # 現在の設定をダンプ
+
+    > Found 2 keys in domain 'Apple Global Domain': {
+    >    InitialKeyRepeat = 9;
+    >    KeyRepeat = 2;
+    > }
+ 
+    defaults write -g InitialKeyRepeat -int 9  # 設定
+    defaults write -g KeyRepeat -int 2         # 設定
     ```
+
 
 # Change Shell
 

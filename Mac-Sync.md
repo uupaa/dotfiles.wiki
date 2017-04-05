@@ -245,3 +245,15 @@ function! NERDTreeGrep()
 
 endfunction
 ```
+
+
+## npmrc
+
+`npm publish` するには `npm adduser` が必要。 一度 npm adduser を行うと `~/.npmrc` に認証情報が記録されているので、それをまるごとコピーしてくると良い。
+
+```
+//registry.npmjs.org/:_password=...
+//registry.npmjs.org/:username=uupaa
+//registry.npmjs.org/:email=uupaa.js@gmail.com
+//registry.npmjs.org/:always-auth=false
+```

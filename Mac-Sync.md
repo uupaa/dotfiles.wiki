@@ -257,3 +257,12 @@ endfunction
 //registry.npmjs.org/:email=uupaa.js@gmail.com
 //registry.npmjs.org/:always-auth=false
 ```
+
+## KeyChain
+
+`ssh-add -K` で id_rsa の パスフレーズを KeyChain に登録しておくと、毎回入力する手間を省くことができます。
+
+```
+ssh-add -K                                                                                                                           > Enter passphrase for ~/.ssh/id_rsa:
+> Identity added: ...
+```

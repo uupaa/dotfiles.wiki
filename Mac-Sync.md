@@ -272,3 +272,5 @@ ssh-add -K                                                                      
 設定 - キーボード - ショートカットタブを開き Left ペインの キーボードを選択、 "次のウインドウを操作対象にする" のショートカットを COMMAND + SPACE に変更する。
 
 Spotlight のショートカットキーと衝突するので、Spotlight のショートカットキーをチェックボックスで off にする
+
+これで、COMMAND + SPACE で同種の window をトグル移動できるようになる。 Chrome や vim を複数開いているときに COMMAND + SPACE でウインドウ間を移動できる。

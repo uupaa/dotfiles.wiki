@@ -266,3 +266,9 @@ endfunction
 ssh-add -K                                                                                                                           > Enter passphrase for ~/.ssh/id_rsa:
 > Identity added: ...
 ```
+
+## Keyboard shortcut
+
+設定 - キーボード - ショートカットタブを開き Left ペインの キーボードを選択、 "次のウインドウを操作対象にする" のショートカットを COMMAND + SPACE に変更する。
+
+Spotlight のショートカットキーと衝突するので、Spotlight のショートカットキーをチェックボックスで off にする

@@ -175,7 +175,7 @@ Chrome に ログインしていると自動的にブックマークと拡張機
 - [Wiki Search for GitHub](https://chrome.google.com/webstore/detail/wiki-search-for-github/gdifdhnjmjaidbajhapmbcbnoocoeooc)
     - GitHub の wiki ページに検索機能を付与する拡張機能です
 
-# MacVIM
+# MacVim
 
 バックアップディレクトリを作成し、 Vundle をインストール
 

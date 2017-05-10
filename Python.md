@@ -8,7 +8,7 @@ python3 -V
 
 必要に応じて dotfiles/.zshrc に以下の行を追加
 
-```
+```zsh
 ## Python3
 alias p3='python3'
 ```

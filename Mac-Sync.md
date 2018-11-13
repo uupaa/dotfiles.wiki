@@ -52,6 +52,7 @@ mkdir ~/backup # もろもろのバックアップ用
 - HttpServer
   - nginx `brew install nginx`
    - /usr/local/etc/nginx/nginx.conf を自分用の設定に置き換える
+  - Python簡易サーバ `$ python -m SimpleHTTPServer 8888`
 - Media
   - OBS - https://obsproject.com/
   - LadioCast (App Store)
@@ -199,7 +200,7 @@ pbcopy < ~/.ssh/id_rsa.pub   クリップボードに公開鍵がコピーされ
 この状態で GitHub にログインし、 https://github.com/settings/ssh で `[Add SSH Key]` をクリックし Title に適当な名前を設定し、
 Key に先ほどコピーした 公開鍵をペーストし `[Add Key]` をクリックして登録
 
-# dotfiles の適用
+# dotfiles
 
 ```bash
 cd ~
@@ -226,14 +227,31 @@ Chrome に ログインしていると自動的にブックマークと拡張機
 - [Wiki Search for GitHub](https://chrome.google.com/webstore/detail/wiki-search-for-github/gdifdhnjmjaidbajhapmbcbnoocoeooc)
     - GitHub の wiki ページに検索機能を付与する拡張機能。有能
 
-# MacVim
+# Vim
 
-バックアップディレクトリを作成し Vundle をインストール
+```sh
+$ cd ~
+$ git clone git@github.com:uupaa/dotfiles.git    # 失敗する場合は、SSH Key を GitHub に登録するところからやり直し
+```
 
-```bash
-mkdir ~/backup/vim         # vim用バックアップディレクトリを作成
-mkdir ~/.vim
-git clone http://github.com/gmarik/vundle.git ~/.vim/vundle/vundle.git
+バックアップディレクトリと各種 alias を作成
+
+```sh
+$ mkdir ~/backup             # バックアップディレクトリ
+$ mkdir ~/backup/vim         # vim バックアップディレクトリ
+
+$ ln -s ~/dotfiles/.gvimrc .gvimrc
+$ ln -s ~/dotfiles/.vimrc .vimrc
+$ ln -s ~/dotfiles/.zshrc .zshrc
+$ ln -s ~/dotfiles/.vimtemplate .vimtemplate
+```
+
+Vundle をインストール
+
+```sh
+$ cd ~
+$ mkdir .vim
+$ git clone http://github.com/gmarik/vundle.git ~/.vim/vundle/vundle.git
 ```
 
 MacVim を再起動し MacVim 上で、 `:BundleInstall` を実行
@@ -298,9 +316,11 @@ endfunction
 ```
 
 
-## npmrc
+# npmrc
 
-`npm publish` するには `npm adduser` が必要。 一度 npm adduser を行うと `~/.npmrc` に認証情報が記録されているので、それをまるごとコピーしてくると良い。
+`npm publish` すると authorize が必要と言われる場合は、`npm adduser` で uupaa, いつもの+npm, uupaa.js@gmail.com と入力する
+
+一度 npm adduser を行うと `~/.npmrc` に認証情報が記録されているので、それをまるごとコピーしてきても良い。
 
 ```
 //registry.npmjs.org/:_password=...
@@ -309,11 +329,73 @@ endfunction
 //registry.npmjs.org/:always-auth=false
 ```
 
-## KeyChain
+# KeyChain
 
 `ssh-add -K` で id_rsa の パスフレーズを KeyChain に登録しておくと、毎回入力する手間を省くことができる。
 
 ```
 ssh-add -K                                                                                                                           > Enter passphrase for ~/.ssh/id_rsa:
 > Identity added: ...
+```
+
+# Git
+
+`$ git clone` とタイプすると、Xcode command-line tools のインストールになる。入ってなかったらインストール
+
+以下のコマンドで、`~/.gitconfig` を削除し、~/dotfiles/.gitconfig のエリアスに置き換える
+
+```sh
+cd ~
+rm .gitconfig
+ln -s dotfiles/.gitconfig .gitconfig
+```
+
+# 辞書
+
+Google IME の辞書に以下の文字列を一度テキストファイルとして保存してからインポートする
+
+```
+ぬぬ	(υ・﹏・)υ	名詞	
+ぬぬ	(ε・◇・)з	名詞	
+ぬぬ	(ε＞﹏＜)з	名詞	
+ぬぬ	ヾ(๑╹◡╹)ﾉ"	名詞	
+ぬぬ	(ε・﹏・)з	名詞	
+ぬぬ	(ε・◇・)ゞ	名詞	
+ぬぬ	(っ>﹏<)っ	名詞	
+ぬぬ	∩(＞◡＜*)∩	名詞	
+ぬぬ	ヽ(・◇・)ゝぱ	名詞	
+ぬぬ	(　´・◇) (´・﹏・) ね～ (・﹏・｀) (◇・｀ )	名詞	
+ぬぬ	(ε・ー・)з	名詞	
+ぬぬ	(ε>﹏<)з	名詞	
+ぬぬ	(　´・ω) (´・ω・) (・ω・｀) (ω・｀ )	名詞	
+ぬぬ	(　´・◇) (´・﹏・) (・﹏・｀) (◇・｀ )	名詞	
+ぬぬ	ヽ(・ω・)ゝ ぱ	名詞	
+ぬぬ	ヽ(・◇・)ゝ ぱ	名詞	
+ぬぬ	ι(´Д｀υ)ｱﾂｨｰ	名詞	
+ぬぬ	(υ>﹏<)υ	名詞	
+ぬぬ	(εŏ﹏ŏ)з	名詞	
+ぬぬ	(ミ・◇・ミ)	名詞	
+ぬぬ	(з・◇・ε)	名詞	
+ぬぬ	0(:3 _ )=~	名詞	
+ぬぬ	(ε・◇・)っ	名詞	
+ぬぬ	ヾ(:3ﾉｼヾ)ﾉｼ 	名詞	
+ぬぬ	(つ◇⊂)	名詞	
+きりとり	---✂-------------------✂---	名詞	
+ぬぬ	(ε・ ワ ・)з	名詞	
+ぬぬ	(ε・◇・)з o O (	名詞	
+ぬぬ	つりばり… (ε・ ヮ ・)з ﷼	名詞	
+ぬぬ	(ა✘﹏✘)ა	名詞	
+ぬぬ	_(」੭ुU•ㅅ•)੭ु⁾⁾	名詞	
+ぬぬ	(     ε ◕ ᴥ ◕ )з o O ( ねぇ知ってる?	名詞	
+ぬぬ	(ε⊝﹏⊝)з o O ( Zzz	名詞	
+ぬぬ	(ε◉◇◉)з o O ( !!	名詞	
+ぬぬ	(ε ⬭ ◇ ⬭ )з	名詞	
+ぬぬ	(ε・ဓ・)з	名詞	
+ぬぬ	(੭ु• ◇ •)੭ु⁾⁾ 	名詞	
+ぬぬ	࿓[ ❚ ‿‿ ❚ ]	名詞	
+ぬぬ	࿓[＞▲＜]	名詞	
+ぬぬ	(  ❚  ᴥ  ❚  )	名詞	
+ぬぬ	﷼	名詞	
+ぬぬ	  Ⓞ Ⓞ[ ❚ ‿‿ ❚ ]	名詞	
+ぬぬ	( Ⓞ෴Ⓞ )	名詞	
 ```

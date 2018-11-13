@@ -65,6 +65,27 @@ mkdir ~/backup # もろもろのバックアップ用
 
 ## Settings
 
+- Keyboard
+  - ショートカット
+    - Left ペインの キーボードを選択、 "次のウインドウを操作対象にする" のショートカットを COMMAND + SPACE に変更する。
+      - Spotlight のショートカットキーと衝突するので、Spotlight のショートカットキーをチェックボックスで off にする
+      - これで、COMMAND + SPACE で同種の Window間をトグルで移動できるようになる。 Chrome や vim を複数開いているときに COMMAND + SPACE でウインドウ間を移動できる。
+    - KeyRepeat 設定 - http://vimtaku.github.io/blog/2017/01/29/keyrepeat/ を参考に設定。再起動で適用される
+
+      ```bash
+      defaults find KeyRepeat     # 現在の設定をダンプ
+
+      > Found 2 keys in domain 'Apple Global Domain': {
+      >    InitialKeyRepeat = 9;
+      >    KeyRepeat = 2;
+      > }
+ 
+      defaults write -g InitialKeyRepeat -int 9  # 設定
+      defaults write -g KeyRepeat -int 2         # 設定
+      ```
+
+- 共有
+  - コンピューター名 ▶ 短い名前に変更 (eg: NewMBA
 - トラックパッド
   - ポイントとクリック
     - 軌道の速さを調節
@@ -116,27 +137,7 @@ mkdir ~/backup # もろもろのバックアップ用
 - Google IME
   - 辞書は box/pc-sync/Google.IME.dict.txt に sync しておいて新Mac側で取り込む
 
-- Keyboard
-  - ショートカット
-    - Left ペインの キーボードを選択、 "次のウインドウを操作対象にする" のショートカットを COMMAND + SPACE に変更する。
-      - Spotlight のショートカットキーと衝突するので、Spotlight のショートカットキーをチェックボックスで off にする
-      - これで、COMMAND + SPACE で同種の Window間をトグルで移動できるようになる。 Chrome や vim を複数開いているときに COMMAND + SPACE でウインドウ間を移動できる。
-  - キーリピート設定
-    - Karabiner - https://pqrs.org/osx/karabiner/index.html.ja
-    - Karabiner が利用できない場合は Karabiner-Elements を利用する
-    - KeyRepeat を設定できない版の場合は、http://vimtaku.github.io/blog/2017/01/29/keyrepeat/ を参考に以下を設定し適当なタイミングでOSを再起動する
 
-      ```bash
-      defaults find KeyRepeat     # 現在の設定をダンプ
-
-      > Found 2 keys in domain 'Apple Global Domain': {
-      >    InitialKeyRepeat = 9;
-      >    KeyRepeat = 2;
-      > }
- 
-      defaults write -g InitialKeyRepeat -int 9  # 設定
-      defaults write -g KeyRepeat -int 2         # 設定
-      ```
 
 # Shell
 

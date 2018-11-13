@@ -1,32 +1,107 @@
-Mac El Capitan から Mac Sierra へお引っ越し
+古い Mac から 新しい Mac にお引っ越し
 
 ## Add Working Directory
 
-作業ディレクトリとバックアップディレクトリを作成する。
+作業ディレクトリとバックアップディレクトリを作成してから作業する。終わったら消す
 
 ```bash
 mkdir ~/wip    # 作業全般をここで行う
-mkdir ~/backup # 汎用バックアップ用
+mkdir ~/backup # もろもろのバックアップ用
 ```
-
-## OS Settings
-
-- Window を3本指でドラッグ可能にする
-  - https://support.apple.com/ja-jp/HT204609
 
 ## Add Software
 
-- Box (Appはインストールせず Web Page から使用する)
-- Google Chrome Stable + Canary
-- Google IME
-  - 辞書: box/pc-sync/Google.IME.dict.txt
-- Safari Technology Preview - https://developer.apple.com/safari/download/
-- Xcode
-- Xcode command line tools
+- IME
+  - Google IME
+- Editor
+  - [Mac VIM](https://code.google.com/p/macvim-kaoriya/)
+  - 0xED - http://www.suavetech.com/0xed/
+  - Visual Studio Code - https://code.visualstudio.com/
+    - Extensions: Beautify, ESLint, npm (npm support for VS Code), Vim, TSLint, C/C++, C++ Intellisense
+- Browser
+  - Google Chrome
+  - Google Chrome Canary
+  - Safari Technology Preview - https://developer.apple.com/safari/download/
+- DevTools
+  - The Unarchiver (App Store)(4GB を超えるファイルの解凍に必要)(Sierra以降ではOS標準で解凍できるため不要?)
+  - iTerm - https://www.iterm2.com/
+  - AppCleaner - http://freemacsoft.net/appcleaner/
+  - Xcode
+  - Xcode command line tools
     - Xcode を起動し menu の Xcode から Open Developer Tools -> More Developer Tools -> (open WebPage, Login Apple Dev ID) -> Download DeveloperTools
-- MacVim - https://github.com/splhack/macvim-kaoriya/releases/tag/20170322
-- iTerm - https://www.iterm2.com/
-- 夜フクロウ (App Store)
+  - HomeBrew `ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
+  - Android File Transfer - https://www.android.com/filetransfer/
+  - Android Studio - https://developer.android.com/studio/
+  - Charles - https://www.charlesproxy.com/
+  - Gyazo - https://gyazo.com/download/
+  - Skitch (App Store)
+  - ag `brew install ag`
+  - node `brew install node`
+  - VirtualBox - https://www.virtualbox.org/
+    - MSEdge - Win10_preview - https://developer.microsoft.com/en-us/microsoft-edge/tools/vms/
+    - 共有フォルダ `mkdir ~/Downloads/VM-SHARE` 自動マウント
+  - ffmpeg `brew install ffmpeg`
+- Container
+  - Docker - https://store.docker.com/
+- Sync
+  - Box (必要に応じて)(Appはインストールせず Web Page から使用する)
+- SNS
+  - Slack (App Store)
+  - 夜フクロウ (App Store)
+  - Line (App Store)
+- HttpServer
+  - nginx `brew install nginx`
+   - /usr/local/etc/nginx/nginx.conf を自分用の設定に置き換える
+- Media
+  - OBS - https://obsproject.com/
+  - LadioCast (App Store)
+  - VLC - http://www.videolan.org/
+  - Audacity - http://www.audacityteam.org/
+  - SWFInvestigator - http://labs.adobe.com/technologies/swfinvestigator/
+- node
+   - WebModule でビルドする場合は `brew install node@0.12`
+
+
+## Settings
+
+- トラックパッド
+  - ポイントとクリック
+    - 軌道の速さを調節
+  - スクロールとズーム
+    - [ ] スクロールの方向: ナチュラル
+  - その他のジェスチャ
+    - [x] Mission Control ▶ 4本指で上にスワイプ
+    - [x] アプリケーションExpose ▶ 4本指で下にスワイプ
+    - [x] 3本指でウインドウをドラッグ可能にする - https://support.apple.com/ja-jp/HT204609
+
+- アクセシビリティ
+  - ズーム機能(プレゼンなどの必要に応じて設定)
+    - [x] キーボードショートカットを使ってズーム
+    - [x] スクロールジェスチャと修飾キーを使ってズーム
+
+- 日付と時刻
+  - 時計
+    - [x] 日付を表示
+
+- ネットワーク
+  - WiFi (必要なら有線LANも)
+    - VPN (必要なら設定)
+
+- Google IME
+  - 環境設定
+    - ローマ字・かな入力 ▶ かな
+    - ￥ キーで入力する文字 ▶ バックスラッシュ
+    - スペースの入力 ▶ 半角
+    - キー設定の選択 ▶ ATOK
+- Google Chrome
+    - 既存のアカウントでログインし sync する
+- Google Chrome Canary
+    - 既存のアカウントでログインし sync する
+- iTerm2
+    - Preferences
+        - General
+            - [x] Allow Clipboard access to terminal apps
+- 夜フクロウ
     - 設定
         - 表示
             - [x] 片思いバッジを表示する
@@ -37,55 +112,34 @@ mkdir ~/backup # 汎用バックアップ用
         - サービス
             - イメージサービス
                 - http://gadget-shot.com/apps/mac-apps/22638
-- [Mac VIM](https://code.google.com/p/macvim-kaoriya/)
-- Line (App Store)
-- OBS - https://obsproject.com/
-- LadioCast (App Store)
-- VLC - http://www.videolan.org/
-- AppCleaner - http://freemacsoft.net/appcleaner/
-- Android File Transfer - https://www.android.com/filetransfer/
-- Audacity - http://www.audacityteam.org/
-- 0xED - http://www.suavetech.com/0xed/
-- Docker - https://store.docker.com/
-- SWFInvestigator - http://labs.adobe.com/technologies/swfinvestigator/
-- Android Studio - https://developer.android.com/studio/
-- VS Code - https://code.visualstudio.com/
-    - Extensions: Beautify, ESLint, npm (npm support for VS Code), Vim, TSLint, C/C++, C++ Intellisense
-- VirtualBox - https://www.virtualbox.org/
-    - MSEdge - Win10_preview - https://developer.microsoft.com/en-us/microsoft-edge/tools/vms/
-    - 共有フォルダ `mkdir ~/Downloads/VM-SHARE` 自動マウント
-- The Unarchiver (App Store)(4GB を超えるファイルの解凍に必要)(Sierra ではOS標準で解答できるため不要っぽい)
-- Slack (App Store)
-- Charles - https://www.charlesproxy.com/
-- Gyazo - https://gyazo.com/download/
-- Skitch (App Store)
-- HomeBrew `ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
-- ag `brew install ag`
-- node
-   - WebModule でビルドする場合は `brew install node@0.12`
-- nginx `brew install nginx`
-   - /usr/local/etc/nginx/nginx.conf を自分用の設定に置き換える
-- ffmpeg `brew install ffmpeg`
-- Karabiner - https://pqrs.org/osx/karabiner/index.html.ja
-   - Karabiner が利用できない場合は Karabiner-Elements を利用する
-   - KeyRepeat を設定できない版の場合は、http://vimtaku.github.io/blog/2017/01/29/keyrepeat/ を参考に以下を設定し適当なタイミングでOSを再起動する
+- Google IME
+  - 辞書は box/pc-sync/Google.IME.dict.txt に sync しておいて新Mac側で取り込む
 
-    ```bash
-    defaults find KeyRepeat     # 現在の設定をダンプ
+- Keyboard
+  - ショートカット
+    - Left ペインの キーボードを選択、 "次のウインドウを操作対象にする" のショートカットを COMMAND + SPACE に変更する。
+      - Spotlight のショートカットキーと衝突するので、Spotlight のショートカットキーをチェックボックスで off にする
+      - これで、COMMAND + SPACE で同種の Window間をトグルで移動できるようになる。 Chrome や vim を複数開いているときに COMMAND + SPACE でウインドウ間を移動できる。
+  - キーリピート設定
+    - Karabiner - https://pqrs.org/osx/karabiner/index.html.ja
+    - Karabiner が利用できない場合は Karabiner-Elements を利用する
+    - KeyRepeat を設定できない版の場合は、http://vimtaku.github.io/blog/2017/01/29/keyrepeat/ を参考に以下を設定し適当なタイミングでOSを再起動する
 
-    > Found 2 keys in domain 'Apple Global Domain': {
-    >    InitialKeyRepeat = 9;
-    >    KeyRepeat = 2;
-    > }
+      ```bash
+      defaults find KeyRepeat     # 現在の設定をダンプ
+
+      > Found 2 keys in domain 'Apple Global Domain': {
+      >    InitialKeyRepeat = 9;
+      >    KeyRepeat = 2;
+      > }
  
-    defaults write -g InitialKeyRepeat -int 9  # 設定
-    defaults write -g KeyRepeat -int 2         # 設定
-    ```
+      defaults write -g InitialKeyRepeat -int 9  # 設定
+      defaults write -g KeyRepeat -int 2         # 設定
+      ```
 
+# Shell
 
-# Change Shell
-
-`cat /etc/shells` で利用可能なシェルとパスを確認し `chsh -s /bin/zsh` でシェルを変更。ターミナルを再起動
+`cat /etc/shells` で利用可能なシェルとパスを確認し `chsh -s /bin/zsh` で zshにシェルを変更。ターミナルを再起動
 
 ```bash
 cat /etc/shells
@@ -163,21 +217,18 @@ ln -s ~/dotfiles/.gitconfig .gitconfig
 Chrome に ログインしていると自動的にブックマークと拡張機能が引き継がれる。以下がヘビーユースしている拡張機能
 
 - [Allow-Control-Allow-Origin](https://chrome.google.com/webstore/detail/allow-control-allow-origi/nlfbmbojpeacfghkpbjhddihlkkiljbi)
-    - ブラウザのCORS制限を突破する拡張機能です。これがないとテストできずに困ったことになるので入れておく
-- [Chrome Apps & Extensions Developer Tools](https://chrome.google.com/webstore/detail/chrome-apps-extensions-de/ohmmkhmmmpcnpikjeljgnaoabkaalbgc) 
-    - グランブルーファンタジーなどのChrome Apps化されているゲームでDevToolsを開くための拡張機能です。これがないとChrome Appsベースのアプリをデバッグできないので入れておく
+    - ブラウザのCORS制限を突破する拡張機能。無理な場合もあるので https://github.com/uupaa/WebApp2/wiki/CORS を参照し、コマンドラインからChromeをサイバーノーガードで起動する方法がおすすめ
 - [Google 翻訳](https://chrome.google.com/webstore/detail/google-translate/aapbdbdomjkkjkaonfhkkikfgjllcleb)
 - [JSONView](https://chrome.google.com/webstore/detail/jsonview/chklaanhfefbnpoihckbnefhakgolnmc)
-    - 人間が読めない状態の JSON を pretty print してくれる拡張機能です。 JSON Parse Error が発生する場合は、エラーの場所を指摘してくれます
-- [RSS Feed Reader](https://chrome.google.com/webstore/detail/rss-feed-reader/pnjaodmkngahhkoihejjehlcdlnohgmp)
+    - 人間が読めない状態の JSON を pretty print してくれる拡張機能。 JSON Parse Error が発生する場合は、エラーの場所を指摘してくれる
 - [The QR Code Extension](https://chrome.google.com/webstore/detail/the-qr-code-extension/oijdcdmnjjgnnhgljmhkjlablaejfeeb)
-    - Chrome で表示中のページを Mobile Safari や Chrome for Android で表示したい場合などに有用です。USBケーブルがない場合などにURLを手打ちせずに済みます
+    - 表示中のページのURLをスマホのQRリーダーで取り込み、スマホで見る
 - [Wiki Search for GitHub](https://chrome.google.com/webstore/detail/wiki-search-for-github/gdifdhnjmjaidbajhapmbcbnoocoeooc)
-    - GitHub の wiki ページに検索機能を付与する拡張機能です
+    - GitHub の wiki ページに検索機能を付与する拡張機能。有能
 
 # MacVim
 
-バックアップディレクトリを作成し、 Vundle をインストール
+バックアップディレクトリを作成し Vundle をインストール
 
 ```bash
 mkdir ~/backup/vim         # vim用バックアップディレクトリを作成
@@ -260,17 +311,9 @@ endfunction
 
 ## KeyChain
 
-`ssh-add -K` で id_rsa の パスフレーズを KeyChain に登録しておくと、毎回入力する手間を省くことができます。
+`ssh-add -K` で id_rsa の パスフレーズを KeyChain に登録しておくと、毎回入力する手間を省くことができる。
 
 ```
 ssh-add -K                                                                                                                           > Enter passphrase for ~/.ssh/id_rsa:
 > Identity added: ...
 ```
-
-## Keyboard shortcut
-
-設定 - キーボード - ショートカットタブを開き Left ペインの キーボードを選択、 "次のウインドウを操作対象にする" のショートカットを COMMAND + SPACE に変更する。
-
-Spotlight のショートカットキーと衝突するので、Spotlight のショートカットキーをチェックボックスで off にする
-
-これで、COMMAND + SPACE で同種の window をトグル移動できるようになる。 Chrome や vim を複数開いているときに COMMAND + SPACE でウインドウ間を移動できる。

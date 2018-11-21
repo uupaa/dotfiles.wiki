@@ -219,7 +219,8 @@ ln -s ~/dotfiles/.vimrc .vimrc
 ln -s ~/dotfiles/.vimtemplate .vimtemplate
 ln -s ~/dotfiles/.gvimrc .gvimrc
 rm .gitconfig # ファイルが存在しない場合は不要
-ln -s ~/dotfiles/.gitconfig .gitconfig 
+ln -s ~/dotfiles/.gitconfig .gitconfig
+mkdir -p ~/backup/vim
 ```
 
 # Chrome Bookmark and Extensions

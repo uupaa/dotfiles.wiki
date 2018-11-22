@@ -1,3 +1,5 @@
 - [Home](./Home)
 - [Mac-Sync](./Mac-Sync)
+- [Settings](./Settings)
+  - [VSCode](./Settings-VSCode)
 - [Python](./Python)

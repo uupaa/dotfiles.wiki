@@ -2,4 +2,5 @@
 - [Mac-Sync](./Mac-Sync)
 - [Settings](./Settings)
   - [VSCode](./Settings-VSCode)
+  - [Android Studio](./Setting-AndroidStudio)
 - [Python](./Python)

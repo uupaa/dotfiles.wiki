@@ -39,7 +39,7 @@ MacVIM を再起動し `:VundleInstall` を実行します(`:PluginInstall` で�
 
 # add grep function
 
-> grep 機能をVIM上で実行するよりも、VSCode を使用することを検討すべきでしょう。
+> grep を VIM 上で実行するよりも、より高速な VSCode での検索機能を使用することを検討すべきでしょう。
 
 grep 機能を nerdtree に追加するには、http://yp.xenophy.com/?p=78 を参考に https://gist.githubusercontent.com/masaakif/414375/raw/71cf6a760578c2d484a835a6195facd7fb1368c6/grep_menuitem.vim を ~/.vim/bundle/nerdtree/nerdtree_plugin/grep_menuitem.vim にコピーし、MacVim を再起動すると grep が可能になります。
 
